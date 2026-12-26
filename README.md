@@ -90,25 +90,7 @@ Beyond writing code, I'm passionate about software architecture, clean code, per
 ## 📊 GitHub Analytics & Activity
 
 <div align="center">
-  <img width="88%" src="https://github-readme-stats-fast.vercel.app/api?username=ParsaBarzegar88&show_icons=true&hide_border=false&bg_color=070B16&border_color=1E293B&border_radius=14&title_color=00F0FF&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" alt="GitHub Stats" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="88%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ParsaBarzegar88&layout=compact&hide_border=false&bg_color=070B16&border_color=1E293B&border_radius=14&title_color=00F0FF&text_color=CBD5E1&langs_count=8" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
   <img width="88%" src="https://streak-stats.demolab.com?user=ParsaBarzegar88&hide_border=false&background=070B16&border=1E293B&border_radius=14&ring=00F0FF&fire=E879F9&currStreakLabel=00F0FF&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ParsaBarzegar88&theme=tokyonight" alt="GitHub Contribution Activity" />
 </div>
 
 <br/>
