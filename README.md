@@ -90,7 +90,7 @@ Beyond writing code, I'm passionate about software architecture, clean code, per
 ## 📊 GitHub Analytics & Activity
 
 <div align="center">
-  <img width="88%" src="https://streak-stats.demolab.com?user=ParsaBarzegar88&hide_border=false&background=070B16&border=1E293B&border_radius=14&ring=00F0FF&fire=E879F9&currStreakLabel=00F0FF&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=ParsaBarzegar88&hide_border=false&background=070B16&border=1E293B&border_radius=14&ring=00F0FF&fire=E879F9&currStreakLabel=00F0FF&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
 </div>
 
 <br/>
