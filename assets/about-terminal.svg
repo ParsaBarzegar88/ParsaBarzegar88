@@ -1,0 +1,69 @@
+<svg width="860" height="318" viewBox="0 0 860 318" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ideBg" x1="0" y1="0" x2="860" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#060913"/>
+    </linearGradient>
+    <linearGradient id="topGlow" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#C084FC" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Main IDE Window (Full 860px Native Width -> Huge Crisp Code) -->
+  <rect x="1.5" y="1.5" width="857" height="315" rx="16" fill="url(#ideBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M1.5 17.5 C1.5 8.66 8.66 1.5 17.5 1.5 H842.5 C851.34 1.5 858.5 8.66 858.5 17.5 V46 H1.5 V17.5 Z" fill="#0F172A"/>
+  <rect x="0" y="1.5" width="860" height="2" fill="url(#topGlow)"/>
+  <line x1="1.5" y1="46" x2="858.5" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="26" cy="24" r="6" fill="#EF4444"/>
+  <circle cx="46" cy="24" r="6" fill="#F59E0B"/>
+  <circle cx="66" cy="24" r="6" fill="#10B981"/>
+
+  <!-- Active File Tab -->
+  <rect x="94" y="9" width="186" height="37" rx="8" fill="#0B1120"/>
+  <text x="114" y="31" fill="#38BDF8" font-size="12.5" class="mono" font-weight="700">TS</text>
+  <text x="140" y="31" fill="#F1F5F9" font-size="13.5" class="mono" font-weight="600">parsa.profile.ts</text>
+
+  <!-- Right Status -->
+  <text x="832" y="30" text-anchor="end" fill="#64748B" font-size="12" class="mono">TypeScript 5.x  •  Full-Stack &amp; AI</text>
+
+  <!-- Line Numbers -->
+  <g fill="#334155" font-size="14" class="mono" text-anchor="end">
+    <text x="42" y="78">01</text>
+    <text x="42" y="104">02</text>
+    <text x="42" y="130">03</text>
+    <text x="42" y="156">04</text>
+    <text x="42" y="182">05</text>
+    <text x="42" y="208">06</text>
+    <text x="42" y="234">07</text>
+    <text x="42" y="260">08</text>
+    <text x="42" y="286">09</text>
+  </g>
+
+  <!-- Crisp 14.5px Syntax-Highlighted Code -->
+  <g font-size="14.5" class="mono">
+    <text x="64" y="78"><tspan fill="#C084FC">export const</tspan> <tspan fill="#38BDF8">parsa</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#F8FAFC">{</tspan></text>
+    <text x="64" y="104">  <tspan fill="#7DD3FC">role</tspan><tspan fill="#94A3B8">:</tspan>       <tspan fill="#34D399">"Full-Stack Developer &amp; AI Engineer"</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="64" y="130">  <tspan fill="#7DD3FC">frontend</tspan><tspan fill="#94A3B8">:</tspan>   [<tspan fill="#FDE047">"React"</tspan>, <tspan fill="#FDE047">"Next.js"</tspan>, <tspan fill="#FDE047">"TypeScript"</tspan>, <tspan fill="#FDE047">"Tailwind CSS"</tspan>],</text>
+    <text x="64" y="156">  <tspan fill="#7DD3FC">backend</tspan><tspan fill="#94A3B8">:</tspan>    [<tspan fill="#FDE047">"Node.js"</tspan>, <tspan fill="#FDE047">"Express.js"</tspan>, <tspan fill="#FDE047">"NestJS"</tspan>, <tspan fill="#FDE047">"REST APIs"</tspan>],</text>
+    <text x="64" y="182">  <tspan fill="#7DD3FC">databases</tspan><tspan fill="#94A3B8">:</tspan>  [<tspan fill="#FDE047">"PostgreSQL"</tspan>, <tspan fill="#FDE047">"SQLite"</tspan>, <tspan fill="#FDE047">"Prisma"</tspan>, <tspan fill="#FDE047">"TypeORM"</tspan>],</text>
+    <text x="64" y="208">  <tspan fill="#7DD3FC">aiSystems</tspan><tspan fill="#94A3B8">:</tspan>  [<tspan fill="#F472B6">"LLMs"</tspan>, <tspan fill="#F472B6">"RAG"</tspan>, <tspan fill="#F472B6">"Embeddings"</tspan>, <tspan fill="#F472B6">"Vector DBs"</tspan>, <tspan fill="#F472B6">"Agents"</tspan>],</text>
+    <text x="64" y="234">  <tspan fill="#7DD3FC">focus</tspan><tspan fill="#94A3B8">:</tspan>      [<tspan fill="#38BDF8">"Architecture"</tspan>, <tspan fill="#38BDF8">"Clean Code"</tspan>, <tspan fill="#38BDF8">"Performance"</tspan>],</text>
+    <text x="64" y="260">  <tspan fill="#7DD3FC">motto</tspan><tspan fill="#94A3B8">:</tspan>      <tspan fill="#34D399">"Think beyond the code, engineer with purpose."</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="64" y="286"><tspan fill="#F8FAFC">}</tspan> <tspan fill="#C084FC">as const</tspan><tspan fill="#94A3B8">;</tspan></text>
+    <rect x="168" y="272" width="9" height="17" rx="1.5" fill="#38BDF8" class="cursor"/>
+  </g>
+</svg>

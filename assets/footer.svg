@@ -1,0 +1,161 @@
+<svg width="860" height="226" viewBox="0 0 860 226" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Deep Space Sky -->
+    <linearGradient id="sky" x1="430" y1="0" x2="430" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="55%" stop-color="#0A1026"/>
+      <stop offset="100%" stop-color="#110A2B"/>
+    </linearGradient>
+
+    <!-- Radiant Horizon Halo -->
+    <radialGradient id="horizonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 198) scale(380 130)">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#6366F1" stop-opacity="0.26"/>
+      <stop offset="72%" stop-color="#A855F7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="topAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 34) scale(260 80)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Neon Rail -->
+    <linearGradient id="rail" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00F0FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#EC4899" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Emblem & Quote Gradients -->
+    <linearGradient id="badgeGrad" x1="380" y1="24" x2="480" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+
+    <linearGradient id="quoteGrad" x1="120" y1="90" x2="740" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#DDD6FE"/>
+    </linearGradient>
+
+    <!-- Aurora Wave Gradients -->
+    <linearGradient id="waveA" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <clipPath id="fClip">
+      <rect x="1.5" y="1.5" width="857" height="223" rx="18"/>
+    </clipPath>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .quote { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .tw1 { animation: tw 2.8s ease-in-out infinite; }
+    .tw2 { animation: tw 3.9s ease-in-out 1s infinite; }
+    .tw3 { animation: tw 4.6s ease-in-out 2s infinite; }
+    .pulse-aura { animation: aura 4.5s ease-in-out infinite; }
+    .dot-live { animation: dotP 2.2s ease-in-out infinite; transform-origin: 274px 176px; }
+
+    @keyframes tw {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+    @keyframes aura {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes dotP {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.38); }
+    }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <!-- Sky & Glows -->
+    <rect width="860" height="226" fill="url(#sky)"/>
+    <rect width="860" height="226" fill="url(#topAura)"/>
+    <rect width="860" height="226" fill="url(#horizonGlow)" class="pulse-aura"/>
+
+    <!-- Subtle Cyber Perspective Grid on Bottom Floor -->
+    <g stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1">
+      <line x1="0" y1="158" x2="860" y2="158"/>
+      <line x1="0" y1="176" x2="860" y2="176"/>
+      <line x1="0" y1="198" x2="860" y2="198"/>
+      <line x1="430" y1="140" x2="430" y2="226"/>
+      <line x1="360" y1="140" x2="260" y2="226"/>
+      <line x1="290" y1="140" x2="90" y2="226"/>
+      <line x1="220" y1="140" x2="-80" y2="226"/>
+      <line x1="500" y1="140" x2="600" y2="226"/>
+      <line x1="570" y1="140" x2="770" y2="226"/>
+      <line x1="640" y1="140" x2="940" y2="226"/>
+    </g>
+
+    <!-- Layered Luminous Aurora Waves -->
+    <path d="M0 166 C 170 120, 340 198, 520 156 C 680 120, 770 176, 860 144 L 860 226 L 0 226 Z" fill="url(#waveA)"/>
+    <path d="M0 184 C 210 144, 410 212, 620 170 C 740 146, 800 192, 860 166 L 860 226 L 0 226 Z" fill="url(#waveB)"/>
+
+    <!-- Top & Bottom Neon Rails -->
+    <rect x="0" y="1.5" width="860" height="2.5" fill="url(#rail)"/>
+    <rect x="0" y="222" width="860" height="2.5" fill="url(#rail)" opacity="0.75"/>
+
+    <!-- Corner HUD Brackets -->
+    <path d="M20 34 V20 H34" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M826 20 H840 V34" stroke="#E879F9" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M20 192 V206 H34" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M826 206 H840 V192" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1.5"/>
+
+    <!-- Twinkling Starfield -->
+    <circle cx="76" cy="44" r="2" fill="#00F0FF" class="tw1"/>
+    <circle cx="152" cy="84" r="1.5" fill="#818CF8" class="tw2"/>
+    <circle cx="224" cy="36" r="1.4" fill="#F8FAFC" class="tw3"/>
+    <circle cx="642" cy="38" r="1.5" fill="#F8FAFC" class="tw1"/>
+    <circle cx="716" cy="86" r="1.8" fill="#E879F9" class="tw3"/>
+    <circle cx="786" cy="46" r="2.1" fill="#38BDF8" class="tw2"/>
+    <circle cx="114" cy="134" r="1.4" fill="#00F0FF" class="tw3"/>
+    <circle cx="752" cy="136" r="1.4" fill="#C084FC" class="tw1"/>
+
+    <!-- Centered <PB/> Signature Emblem -->
+    <rect x="382" y="22" width="96" height="34" rx="17" fill="#0B1224" stroke="url(#badgeGrad)" stroke-width="1.6" filter="url(#glow)"/>
+    <text x="430" y="44" text-anchor="middle" fill="#FFFFFF" font-size="14" class="mono" font-weight="800" letter-spacing="1">&lt;PB/&gt;</text>
+
+    <!-- Main Signature Quote -->
+    <text x="430" y="94" text-anchor="middle" fill="url(#quoteGrad)" font-size="19" class="quote">
+      "Think beyond the code, engineer with purpose, and build things that matter."
+    </text>
+
+    <!-- Author & Role Subtitle -->
+    <text x="430" y="126" text-anchor="middle" fill="#94A3B8" font-size="13" class="mono" font-weight="600" letter-spacing="2.2">
+      PARSA BARZEGAR  ⚡  FULL-STACK DEVELOPER &amp; AI ENGINEER
+    </text>
+
+    <!-- Glassmorphic Bottom CTA Pill -->
+    <rect x="252" y="158" width="356" height="36" rx="18" fill="#080E1E" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <circle cx="274" cy="176" r="4.5" fill="#10B981" class="dot-live" filter="url(#glow)"/>
+    <text x="440" y="180.5" text-anchor="middle" fill="#E2E8F0" font-size="12" class="mono" font-weight="600" letter-spacing="0.8">
+      LET'S BUILD SOMETHING EXTRAORDINARY
+    </text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="857" height="223" rx="18" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
